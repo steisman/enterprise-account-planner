@@ -1,0 +1,8 @@
+{
+  "name": "enterprise-account-planner",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check app.js"
+  }
+}
